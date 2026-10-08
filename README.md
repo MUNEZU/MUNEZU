@@ -1,55 +1,41 @@
-# Hi, I'm Munez (Yixin Zhou) 👋
+# Munez (Yixin Zhou)
 
-I work at the intersection of enterprise systems, product delivery, and AI — turning real business problems into working products and systems.
+**Technical Consultant / Technical PM · Enterprise SaaS · AI-native Product Delivery**  
+Based in Japan. Working with ServiceNow and enterprise integrations while building practical developer tools and learning products.
 
-Currently working with enterprise systems and ServiceNow in Japan, while building practical AI products and infrastructure.
+I focus on taking real requirements through **solution design, implementation, verification and delivery**. My personal projects use AI coding agents, but scope, acceptance criteria, reviews and release decisions remain explicit.
 
-`Technical PM` · `AI Products`
+## Public projects
 
-## Projects
+| Project | What it does | Status |
+| --- | --- | --- |
+| **[OSS Scout](https://github.com/MUNEZU/oss-scout-public)** | Evidence-first open-source discovery and **REUSE / ADAPT / BUILD** decisions for Claude Code and Codex. License and activity facts are fetched, not invented. | v1.0.0 · published public snapshot |
+| **[Engineering Router](https://github.com/MUNEZU/engineering-router)** | Risk-based Codex multi-agent roles, bounded delegation, independent review and runtime caveats. Adapted from [codex-team-mode](https://github.com/oil-oil/codex-team-mode) with upstream attribution. | v2.2.0 · public |
+| **[X Reply Operator](https://github.com/MUNEZU/x-reply-operator)** | Finds relevant X discussions and drafts natural Japanese replies from a user's own perspective. Human selects and posts; the Skill never publishes automatically. | Early public version · in real-use validation |
 
-- **JAPM — Business Japanese Output Trainer** · `LIVE`  
-  An AI-assisted training product for practicing real Japanese communication in meetings, client conversations, and PM work. Built from a problem I face myself and continuously refined through real usage and evaluation.
+These repositories are **tools and Skills**, not claims of production-scale infrastructure. The READMEs describe installation, scope and known limitations.
 
-- **ASG — AI Supply Gateway** · `PRIVATE INFRASTRUCTURE`  
-  A private multi-model gateway that abstracts upstream AI providers, routing, authentication, and telemetry behind a stable application interface.
+## Private work and ongoing products
 
-- **AVTA — AI Visual Telephone Arena** · `BUILDING`  
-  A visual telephone game where AI models interpret, describe, and redraw images through constrained multimodal handoffs — making information loss and model differences visible through play.
+- **JAPM — Business Japanese Trainer:** a learning product for realistic Japanese workplace communication. The existing training system and the JAPM 3.0 learner experience are at different stages; JAPM 3.0 is under active development.
+- **AI Supply Gateway (ASG):** a private provider-agnostic gateway PoC for model routing, authentication and usage telemetry. Not presented as a commercial production service.
+- **AI Control Plane (AICP3):** a private-preview workflow for scoped coding-agent handoffs, acceptance and delivery. Optional and invoked only when needed.
+- **Japan Admission OS (JAOS):** a deterministic eligibility and application-planning engine intended as a component of a future student-facing admissions product.
 
-## Infrastructure & Experiments
+## Engineering approach
 
-- **AI Control Plane** · `PRIVATE`  
-  A workflow and context-governance layer for coordinating planning, implementation, validation, and handoffs across multiple AI coding tools and projects.
-
-- **Career RPG** · `EXPERIMENT`  
-  An experimental career system that turns real project evidence into skills, progression, and a continuously evolving view of long-term career development.
+**Evidence before claims.** Keep unverified inputs and unknowns visible.  
+**Smallest usable scope.** Ship something real before expanding the roadmap.  
+**Explicit verification.** Separate tests, independent review and product-level validation; don't treat a passing build as proof of user value.
 
 ---
 
-# 中文
+### 日本語
 
-我主要关注企业系统、产品交付与 AI 的交叉领域：把真实业务问题转化成可以实际运行、交付和持续迭代的产品与系统。
+日本で ServiceNow を中心とした企業システム導入・連携に携わり、要件整理、技術調査、設計、実装、検証まで対応しています。個人開発では、AI コーディングツールを活用しながら、スコープ管理・受入条件・検証可能性を重視しています。
 
-目前在日本从事企业系统与 ServiceNow 相关工作，同时持续构建自己的 AI 产品和基础设施。
+公開成果物：**[OSS Scout](https://github.com/MUNEZU/oss-scout-public)**（OSS の調査・採用判断）、**[Engineering Router](https://github.com/MUNEZU/engineering-router)**（Codex の役割分担とレビュー）、**[X Reply Operator](https://github.com/MUNEZU/x-reply-operator)**（X 投稿への返信案作成）。
 
-`Technical PM` · `AI 产品`
+### 中文
 
-## 项目
-
-- **JAPM — 商务日语输出训练工具** · `已上线`  
-  面向会议、客户沟通和 PM 工作场景的 AI 辅助商务日语输出训练产品。它来自我自己真实遇到的问题，并持续通过实际使用和评估进行迭代。
-
-- **ASG — AI Supply Gateway** · `私有基础设施`  
-  一个私有的多模型网关，通过统一接口抽象不同 AI 上游，并处理模型路由、认证和遥测等基础能力。
-
-- **AVTA — AI Visual Telephone Arena** · `开发中`  
-  一个 AI 版“视觉传话游戏”：不同模型依次理解、描述并重新绘制图片，通过受限的信息传递，让信息损失和模型差异以可玩的方式显现出来。
-
-## 基础设施与实验
-
-- **AI Control Plane** · `私有`  
-  一个用于协调多个 AI 编程工具和多个项目的工作流与上下文治理层，覆盖规划、实现、验证和交接。
-
-- **Career RPG** · `实验项目`  
-  一个职业成长实验系统，把真实项目证据映射为技能、成长进度和持续演化的长期能力模型。
+目前在日本从事 ServiceNow 及企业系统集成相关工作，同时开发 AI 工具与学习产品。关注从真实需求、范围控制到验收和交付的完整过程。上面的三个公开仓库可以直接查看代码、使用方式与限制；JAPM、ASG 和 AICP 等主要项目仍以私人仓库开发为主。
